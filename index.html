@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="scorebox">score:0</p>
+    <div class="bird" id="bird">🐤</div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <style>
+        body{
+            padding:0;
+            margin:0;
+            height:100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: skyblue;
+        }
+        .scorebox{
+            margin:10px;
+            font-style: italic;
+            font-weight: bold;
+            
+        }   
+        .bird{
+            position:absolute;
+            left:100px;
+            top:200px;
+            font-size: 50px;
+            
+        }
+        .pipe{
+            position: absolute;
+            width: 70px;
+            background-color: brown;
+        }
+    
+    
+    </style>
+    <script src="script.js"></script>
+</body>
+</html>
